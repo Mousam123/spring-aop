@@ -21,6 +21,6 @@ public class LoggingAspect {
 
     @After("execution(* com.codespring.ShoppingCart.checkOut(..))")
     public void afterLogger() {
-        System.out.println("After logging");
+        System.out.println("After logging, the result is");
     }
 }
